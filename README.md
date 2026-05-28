@@ -1,26 +1,26 @@
-# Metodología de Análisis de Seguridad de Aplicaciones Web Laravel (ASAWL)
+# Metodología de Análisis de Seguridad de Aplicaciones Web Laravel - ASAWL
 
-En el marco de análisis de seguridad para aplicaciones web, desarrollado en el contexto de este repositorio, ASAWL es una metodología diseñada para evaluar y mejorar la seguridad de aplicaciones web construidas con Laravel. Su enfoque principal radica en la identificación y mitigación de vulnerabilidades mediante la aplicación de las mejores prácticas de seguridad específicas para este entorno.
+**(OWASP Top 10:2025 y Laravel 13)**
 
-Laravel, con su potencia y popularidad, facilita el desarrollo ágil de aplicaciones web robustas mediante PHP. Sin embargo, como cualquier herramienta, su uso no garantiza automáticamente la seguridad. ASAWL surge de la necesidad de abordar esta realidad, proporcionando un marco estructurado y adaptado para evaluar su seguridad.
+ASAWL es una metodología de análisis de seguridad para aplicaciones web construidas con Laravel. Esta versión actualiza el enfoque del repositorio al **OWASP Top 10:2025** y a las capacidades de **Laravel 13**, incluyendo PHP 8.3+, middleware moderno, validación con Form Requests, autorización con policies y atributos, protección CSRF formalizada como `PreventRequestForgery`, gestión de dependencias y controles para errores, registros y cadena de suministro.
 
-## Vulnerabilidades de seguridad más frecuentes en Laravel
+El objetivo es servir como guía práctica para identificar, evaluar y mitigar los riesgos más críticos en aplicaciones Laravel actuales. Cada documento mantiene una estructura común: descripción del riesgo, impacto, escenarios habituales en Laravel 13 y controles recomendados.
 
-1. [Inyección SQL (SQLi)](./docs/inyeccion-sql.md)
-2. [Cross-Site Scripting (XSS)](./docs/cross-site-scripting.md)
-3. [Fallos de validación de entrada](./docs/fallos-validacion-de-entrada.md)
-4. [Autenticación y autorización insegura](./docs/autenticacion-autorizacion-insegura.md)
-5. [Cross-Site Request Forgery (CSRF)](./docs/cross-site-request-forgery.md)
-6. [Exposición de datos sensibles](./docs/explotacion-datos-sensibles.md)
-7. [Configuración de Seguridad Incorrecta](./docs/configuracion-seguridad-incorecta.md)
-8. [Diseño inseguro](./docs/diseno-inseguro.md)
-9. [Componentes vulnerables y desactualizado](./docs/componentes-vulnerables-desactualizados.md)
-10. [Registro y monitoreo insuficiente](./docs/registro-monitoreo-insuficiente.md)
+## OWASP Top 10:2025 aplicado a Laravel 13
 
-## Tutoriales
+1. [A01:2025 - Broken Access Control](./docs/broken-access-control.md)
+2. [A02:2025 - Security Misconfiguration](./docs/security-misconfiguration.md)
+3. [A03:2025 - Software Supply Chain Failures](./docs/software-supply-chain-failures.md)
+4. [A04:2025 - Cryptographic Failures](./docs/cryptographic-failures.md)
+5. [A05:2025 - Injection](./docs/injection.md)
+6. [A06:2025 - Insecure Design](./docs/insecure-design.md)
+7. [A07:2025 - Authentication Failures](./docs/authentication-failures.md)
+8. [A08:2025 - Software or Data Integrity Failures](./docs/software-data-integrity-failures.md)
+9. [A09:2025 - Security Logging and Alerting Failures](./docs/security-logging-alerting-failures.md)
+10. [A10:2025 - Mishandling of Exceptional Conditions](./docs/mishandling-exceptional-conditions.md)
 
-- [Bootcamp de Seguridad (EN CONTRUCCIÓN)](./docs/asawl-bootcamp.md)
+## Referencias base
 
-## Código Fuente
-
-- [Aplicacion Web de Ejemplo (EN CONSTRUCCIÓN)](./docs/app-ejemplo.md)
+- [OWASP Top 10:2025](https://owasp.org/Top10/2025/)
+- [Laravel 13.x Documentation](https://laravel.com/docs/13.x)
+- [Laravel 13.x Release Notes](https://laravel.com/docs/13.x/releases)
